@@ -1,0 +1,151 @@
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0,0,0,.75);
+    backdrop-filter: blur(8px);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition: .3s;
+
+    z-index: 1000;
+}
+
+.modal-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.order-modal {
+
+    width: 460px;
+    max-width: 95%;
+
+    background: #151922;
+
+    border: 1px solid rgba(255,255,255,.08);
+
+    border-radius: 22px;
+
+    padding: 35px;
+
+    transform: scale(.9);
+
+    transition: .3s;
+}
+
+.modal-overlay.active .order-modal{
+
+    transform: scale(1);
+
+}
+
+.order-modal h2{
+
+    color:white;
+
+    margin-bottom:25px;
+
+    text-align:center;
+
+}
+
+.order-modal input{
+
+    width:100%;
+
+    margin-bottom:15px;
+
+    padding:14px 18px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:12px;
+
+    background:#202633;
+
+    color:white;
+
+    font-size:15px;
+
+}
+
+.close-modal{
+
+    position:absolute;
+
+    right:20px;
+
+    top:15px;
+
+    cursor:pointer;
+
+    color:white;
+
+    font-size:26px;
+
+}
+
+.order-modal{
+
+    position:relative;
+
+}
+#product {
+
+    width: 100%;
+
+    margin-bottom: 15px;
+
+    padding: 14px 18px;
+
+    border: none;
+
+    outline: none;
+
+    border-radius: 12px;
+
+    background: #202633;
+
+    color: white;
+
+    font-size: 15px;
+
+    appearance: none;
+
+    cursor: pointer;
+
+}
+
+#product option{
+
+    background:#202633;
+
+    color:white;
+
+}
+.product-price{
+
+    color:white;
+
+    margin-bottom:20px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+}
+
+#productPrice{
+
+    color:#7c5cff;
+
+}

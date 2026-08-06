@@ -1,0 +1,147 @@
+.payment-container{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px;
+
+}
+
+.payment-card{
+
+    width:500px;
+
+    max-width:95%;
+
+    background:#151922;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:22px;
+
+    padding:40px;
+
+    color:white;
+
+    box-shadow:0 20px 60px rgba(0,0,0,.35);
+
+}
+
+.payment-card h1{
+
+    text-align:center;
+
+    margin-bottom:15px;
+
+}
+
+.payment-text{
+
+    text-align:center;
+
+    color:#b8b8b8;
+
+    margin-bottom:30px;
+
+}
+
+.info{
+
+    margin-bottom:20px;
+
+}
+
+.info span{
+
+    color:#9ca3af;
+
+    font-size:14px;
+
+}
+
+.info h2{
+
+    margin-top:8px;
+
+    font-size:22px;
+
+}
+
+.payment-card hr{
+
+    border:none;
+
+    height:1px;
+
+    background:#2a3242;
+
+    margin:30px 0;
+
+}
+
+.card-number{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    background:#202633;
+
+    padding:15px;
+
+    border-radius:12px;
+
+    margin:20px 0;
+
+}
+
+.card-number span{
+
+    font-size:18px;
+
+    font-weight:600;
+
+}
+
+.card-number button{
+
+    border:none;
+
+    background:#7c5cff;
+
+    color:white;
+
+    padding:10px 16px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.card-number button:hover{
+
+    transform:scale(1.05);
+
+}
+
+.receiver{
+
+    margin-bottom:30px;
+
+}
+
+#paidButton{
+
+    width:100%;
+
+}

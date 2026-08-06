@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Оплата заказа</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/payment.css">
+
+</head>
+
+<body>
+
+<div class="payment-container">
+
+    <div class="payment-card">
+
+        <h1>✅ Заказ создан</h1>
+
+        <p class="payment-text">
+
+            Спасибо за заказ! Переведите сумму по реквизитам ниже.
+
+        </p>
+
+        <div class="info">
+
+            <span>🎮 Игра</span>
+            <h2 id="gameName">Standoff 2</h2>
+
+        </div>
+
+        <div class="info">
+
+            <span>📦 Пакет</span>
+            <h2 id="productName">100 Gold</h2>
+
+        </div>
+
+        <div class="info">
+
+            <span>💰 Стоимость</span>
+            <h2 id="price">$0.99</h2>
+
+        </div>
+
+        <hr>
+
+        <h3>💳 HUMO</h3>
+
+        <div class="card-number">
+
+            <span id="cardNumber">
+                9860 6067 4533 1755
+            </span>
+
+            <button id="copyCard">
+
+                Копировать
+
+            </button>
+
+        </div>
+
+        <p class="receiver">
+
+            Получатель:
+            <strong>Dilmurod</strong>
+
+        </p>
+
+        <button
+            id="paidButton"
+            class="btn btn-primary">
+
+            Я оплатил
+
+        </button>
+
+    </div>
+
+</div>
+
+<script src="/js/payment.js"></script>
+
+</body>
+
+</html>

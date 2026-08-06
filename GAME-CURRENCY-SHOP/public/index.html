@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>GameShop | Игровая валюта</title>
+
+    <meta name="description"
+          content="Покупка игровой валюты быстро и безопасно">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet"
+          href="/css/style.css">
+
+</head>
+
+<body>
+
+<div class="background">
+
+    <div class="blur blur-purple"></div>
+
+    <div class="blur blur-blue"></div>
+
+</div>
+
+<header class="header">
+
+    <div class="container">
+
+        <a href="#" class="logo">
+
+            <i class="fa-solid fa-gamepad"></i>
+
+            <span>GameShop</span>
+
+        </a>
+
+        <nav class="nav">
+
+            <a href="#hero">Главная</a>
+
+            <a href="#games">Игры</a>
+
+            <a href="#advantages">Преимущества</a>
+
+            <a href="#contacts">Контакты</a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+<main>
+
+<section id="hero" class="hero">
+
+    <div class="container hero-container">
+
+        <div class="hero-left">
+
+            <span class="badge">
+
+                🔥 Лучшие цены
+
+            </span>
+
+            <h1>
+
+                Покупайте игровую валюту
+
+                <span>
+
+                    быстро и безопасно
+
+                </span>
+
+            </h1>
+
+            <p>
+
+                Standoff 2 • PUBG Mobile • Free Fire • Brawl Stars • Mobile Legends • Valorant
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <button class="btn btn-primary">
+
+                    Купить
+
+                </button>
+
+                <button class="btn btn-secondary">
+
+                    Каталог
+
+                </button>
+
+            </div>
+
+            <div class="hero-stats">
+
+                <div>
+
+                    <h3>10000+</h3>
+
+                    <span>Заказов</span>
+
+                </div>
+
+                <div>
+
+                    <h3>4.9★</h3>
+
+                    <span>Рейтинг</span>
+
+                </div>
+
+                <div>
+
+                    <h3>24/7</h3>
+
+                    <span>Поддержка</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="hero-right">
+
+            <div class="hero-card">
+
+                <i class="fa-solid fa-coins"></i>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<section id="games" class="games">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span>ПОПУЛЯРНЫЕ ИГРЫ</span>
+
+            <h2>Выберите игру</h2>
+
+            <p>
+
+                После выбора игры откроется оформление заказа.
+
+            </p>
+
+        </div>
+
+        <div class="games-grid">
+
+            <!-- Карточки создаются через JavaScript -->
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="advantages" class="advantages">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span>ПОЧЕМУ МЫ</span>
+
+            <h2>Почему выбирают нас</h2>
+
+        </div>
+
+        <div class="advantages-grid">
+
+            <div class="advantage-card">
+
+                <i class="fa-solid fa-bolt"></i>
+
+                <h3>Быстро</h3>
+
+                <p>
+
+                    Обработка заказа занимает несколько минут.
+
+                </p>
+
+            </div>
+
+            <div class="advantage-card">
+
+                <i class="fa-solid fa-shield-halved"></i>
+
+                <h3>Безопасно</h3>
+
+                <p>
+
+                    Все заказы обрабатываются вручную и безопасно.
+
+                </p>
+
+            </div>
+
+            <div class="advantage-card">
+
+                <i class="fa-solid fa-headset"></i>
+
+                <h3>Поддержка</h3>
+
+                <p>
+
+                    Работаем ежедневно и отвечаем максимально быстро.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+<footer id="contacts" class="footer">
+
+    <div class="container">
+
+        <p>
+
+            © 2026 GameShop. Все права защищены.
+
+        </p>
+
+    </div>
+
+</footer>
+
+<div class="modal-overlay" id="orderModal">
+
+    <div class="order-modal">
+
+        <span class="close-modal" id="closeModal">
+
+            &times;
+
+        </span>
+
+        <h2 id="modalGame">
+
+            Оформление заказа
+
+        </h2>
+
+        <form id="orderForm">
+
+            <select id="product" required>
+
+                <option value="">
+
+                    Выберите товар
+
+                </option>
+
+            </select>
+
+            <div class="product-price">
+
+                Стоимость:
+
+                <span id="productPrice">
+
+                    $0.00
+
+                </span>
+
+            </div>
+
+            <input
+                type="text"
+                id="playerId"
+                placeholder="Игровой ID"
+                required>
+
+            <input
+                type="text"
+                id="customerName"
+                placeholder="Ваше имя"
+                required>
+
+            <input
+                type="text"
+                id="telegram"
+                placeholder="@telegram">
+
+            <!-- Нужен для JS, но скрыт -->
+            <input
+                type="hidden"
+                id="game">
+
+            <button
+                class="btn btn-primary"
+                type="submit">
+
+                Оформить заказ
+
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<script src="/js/api.js"></script>
+<script src="/js/ui.js"></script>
+<script src="/js/orders.js"></script>
+<script src="/js/main.js"></script>
+
+</body>
+</html>

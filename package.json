@@ -1,0 +1,30 @@
+{
+  "name": "game-currency-shop",
+  "version": "1.0.0",
+  "description": "Online game currency shop with Telegram Bot integration",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "game",
+    "shop",
+    "telegram",
+    "express",
+    "sqlite"
+  ],
+  "author": "Dilmurod",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.19.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^4.21.2",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
